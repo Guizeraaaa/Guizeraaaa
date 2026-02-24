@@ -2,6 +2,7 @@
 
 
 🧑‍💻 Sobre mim
+
  Olá, eu sou Guilherme Correia! Sou um estudante de Ciências da Computação focado no ecossistema .NET, apaixonado por transformar lógica complexa em sistemas eficientes. Minha jornada começou no programa Entra21, onde solidifiquei minhas bases de programação, posteriomente cursei o programa +Devs2Blu como DevOps, nesse curso fui o ganhador de um Hackton onde fizemos uma aplicação em Java que apresentava riscos de contrato após uma analise de IA. Hoje meu foco é ingressar na Área de tecnologia de maneira profissional.
 
 🛠️ No que eu trabalho
