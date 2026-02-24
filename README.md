@@ -15,13 +15,11 @@ Infraestrutura como Código (IaC): Automatizando ambientes na AWS para garantir 
 
 📂 Meus Principais Projetos
 
-AWS Infrastructure as Code: Automação completa de um ambiente escalável na AWS (VPC, EC2, RDS) focando em consistência e segurança via código.
+* **[☁️ AWS Infrastructure as Code](https://github.com/Guizeraaaa/projeto-iac-guilherme)**: Automação completa de um ambiente escalável na AWS (VPC, EC2, RDS) focando em consistência e segurança via código.
+* **[🛒 E-Commerce API](https://github.com/Guizeraaaa/PROJETOWEBUYITAPI)**: Sistema completo com múltiplos domínios e uso intensivo de DTOs para segurança e performance.
+* **[💳 Payment Method API](https://github.com/Guizeraaaa/api-paymentMethod)**: API de alta performance utilizando **Dapper** para execução de SQL puro e otimização de transações.
+* **[🚀 User & Product Management](https://github.com/Guizeraaaa/MinhaApi)**: Desenvolvimento de APIs aplicando o Padrão Repository e Injeção de Dependência nativa do .NET.
 
-Payment Method API: Foco em performance usando Dapper e SQL puro para transações.
-
-User & Product Management: APIs fundamentais aplicando injeção de dependência e contratos de interface.
-
-E-Commerce API: Sistema completo com múltiplos domínios (Categorias, Produtos, Lojas) e uso de DTOs.
 
 📫 Como me encontrar
 LinkedIn: https://www.linkedin.com/in/guilherme-correiaaa/
