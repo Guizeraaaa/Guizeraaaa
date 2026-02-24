@@ -23,11 +23,13 @@ Infraestrutura como Código (IaC): Automatizando ambientes na AWS para garantir 
 
 
 📫 Como me encontrar
+
 LinkedIn: https://www.linkedin.com/in/guilherme-correiaaa/
 
 Email: guilhermebatistacorreia@gmail.com
 
 📊 Linguagens e Ferramentas
+
 C# ASP.NET Core .NET Dapper Entity Framework SQL Server AWS Terraform
 
 <!--
